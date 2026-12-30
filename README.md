@@ -22,19 +22,19 @@ Computer Science and Engineering at VIT Vellore (2023–2027).<br>
 Post-quantum-signed CO2 certificates for Turkish steel under EU CBAM. 664 tests.<br>
 <sub>Solidity · Foundry · FastAPI · LightGBM · Next.js · ML-DSA</sub></td></tr>
 <tr><td width="72"><img src="assets/proj-oncosetu.svg" alt="" width="56"></td><td><b><a href="https://oncosetu-zeta.vercel.app">OncoSetu</a></b><br>
-Records continuity for cancer care, live. 1,360 tests. Team Sankalp, which I led.<br>
+Records continuity for cancer care, live. 1,360 tests. I led the team.<br>
 <sub>Next.js · TypeScript · Postgres</sub></td></tr>
 <tr><td width="72"><img src="assets/proj-lotzero.svg" alt="" width="56"></td><td><b><a href="https://github.com/vj-io/lot-zero">LOT ZERO</a></b><br>
 Food-recall tracing. 1,082 tests.<br>
 <sub>Next.js · TypeScript · Supabase · Vitest · fast-check</sub></td></tr>
 <tr><td width="72"><img src="assets/proj-anubhav.svg" alt="" width="56"></td><td><b><a href="https://github.com/vj-io/Anubhav">Anubhav</a></b><br>
-VR public-speaking coach in 22 Indian languages. Team project.<br>
+VR public-speaking coach in 22 Indian languages.<br>
 <sub>FastAPI · Flutter · scikit-learn · SHAP · Sarvam AI</sub></td></tr>
 <tr><td width="72"><img src="assets/proj-donkey.svg" alt="" width="56"></td><td><b><a href="https://github.com/vj-io/donkey">Donkey</a></b><br>
-Encrypted healthcare records with on-chain access control. Team project.<br>
+Encrypted healthcare records with on-chain access control.<br>
 <sub>Cardano · Aiken · Midnight · Next.js · IPFS</sub></td></tr>
 <tr><td width="72"><img src="assets/proj-desync.svg" alt="" width="56"></td><td><b><a href="https://github.com/vj-io/desync-gameathon8">DESYNC</a></b> (<a href="https://desync-nine.vercel.app">play it</a>)<br>
-First-person stealth game where one key flips the office into code. Three acts, three bosses. Gameathon 8.0 entry by team Kali Mirch.<br>
+First-person stealth game where one key flips the office into code. Three acts, three bosses. Gameathon 8.0 entry.<br>
 <sub>Unity 6.4 · C# · URP · WebGL</sub></td></tr>
 </table>
 
@@ -54,9 +54,9 @@ Also:
 <tr><td width="72"><img src="assets/win-top.svg" alt="" width="56"></td><td><b>Winner, General Track</b><br>Cardano Hackathon Asia, IBW Edition 2025 · Donkey</td></tr>
 <tr><td width="72"><img src="assets/win-top.svg" alt="" width="56"></td><td><b>First Runner-up</b><br>Reskilll Health-a-thon 2026, IIT Bombay · OncoSetu</td></tr>
 <tr><td width="72"><img src="assets/win-top.svg" alt="" width="56"></td><td><b>Sarvam AI Track Prize</b><br>WE Hack 5.0 · Anubhav</td></tr>
-<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>1st Runner-Up, student track</b><br>iQOO Hackathon 2026, Chennai City Battle · with Team Apple</td></tr>
+<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>1st Runner-Up, student track</b><br>iQOO Hackathon 2026, Chennai City Battle</td></tr>
 <tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Overall Runner-Up (180+ teams)</b><br>Sprintathon 2025 · Neuro Career</td></tr>
-<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Won</b><br>Hackulus, graVITas'25 · VR hand interaction</td></tr>
+<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Won</b><br>Hackulus, graVITas'25 · Equilibrium, VR muscle neuro-rehabilitation</td></tr>
 <tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Third Place</b><br>INNO AI, Innovation Week'26 · Wingman AI</td></tr>
 <tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Third Prize</b><br>InnovAct 2025 · Drone fleet dashboard with YOLOv8</td></tr>
 <tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>3rd place</b><br>ReLifer Hackathon 2025 · Drone delivery of CPR kits</td></tr>
@@ -89,6 +89,11 @@ Also:
 </table>
 
 <br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vj-io/vj-io/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/vj-io/vj-io/output/snake.svg" alt="Snake animation eating my contribution graph" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
