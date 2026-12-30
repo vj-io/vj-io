@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Donkey">
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}@keyframes p{0%,82%,100%{transform:scale(1)}91%{transform:scale(1.08)}}.p{animation:p 13s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect width="96" height="96" rx="20" fill="#ff4f90"/><g transform="translate(48 48)" fill="#0d1117"><g class="p"><rect x="-23" y="-5" width="46" height="34" rx="8"/><path d="M-13-4V-14a13 13 0 0 1 26 0V-4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#0d1117" stroke-width="7"/>
+<circle cy="9" r="5" fill="#ff4f90"/><path d="M0 10V18" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#ff4f90" stroke-width="5"/></g></g>
+</svg>
