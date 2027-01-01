@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Medal">
-<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}@keyframes p{0%,82%,100%{transform:scale(1)}91%{transform:scale(1.08)}}.p{animation:p 13s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
-<rect width="96" height="96" rx="20" fill="#39415a"/><g transform="translate(48 48)" fill="#fff0d9"><g class="p"><path d="M-21-30H-8L4-6-7 2zM21-30H8L-4-6 7 2z"/><circle cy="12" r="18" stroke="#39415a" stroke-width="4"/>
-<path fill="#39415a" d="M0 1L3.2 7.6 10.5 8.6 5.2 13.7 6.5 20.9 0 17.5-6.5 20.9-5.2 13.7-10.5 8.6-3.2 7.6z"/></g></g>
-</svg>

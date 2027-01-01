@@ -8,34 +8,41 @@ Computer Science and Engineering at VIT Vellore (2023–2027).<br>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-what-i-do-dark.svg"><img src="assets/head-what-i-do-light.svg" alt="What I do" width="100%"></picture></h2>
 
-<table>
-<tr><td width="72"><img src="assets/icon-dx.svg" alt="" width="56"></td><td><b>Developer experience</b><br>open-source docs tooling, event portals, workshops and build write-ups.</td></tr>
-<tr><td width="72"><img src="assets/icon-ai.svg" alt="" width="56"></td><td><b>AI automation</b><br>crawlers in Python and Node, a bridge-photo inspection agent, an on-device model on Android.</td></tr>
-<tr><td width="72"><img src="assets/icon-xr.svg" alt="" width="56"></td><td><b>XR and games</b><br>XR development at Baldmann, a BCI startup; games in Unity.</td></tr>
-<tr><td width="72"><img src="assets/icon-chain.svg" alt="" width="56"></td><td><b>Blockchain</b><br>Cardano (Aiken, Hydra, Midnight) and Solidity.</td></tr>
-</table>
+<img src="assets/areas.svg" alt="Developer experience: open-source docs tooling, event portals, workshops and build write-ups. AI automation: crawlers in Python and Node, a bridge-photo inspection agent, an on-device model on Android. XR and games: XR development at Baldmann, a BCI startup; games in Unity. Blockchain: Cardano (Aiken, Hydra, Midnight) and Solidity." width="100%">
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-selected-work-dark.svg"><img src="assets/head-selected-work-light.svg" alt="Selected work" width="100%"></picture></h2>
 
 <table>
-<tr><td width="72"><img src="assets/proj-embedproof.svg" alt="" width="56"></td><td><b><a href="https://devpost.com/software/embedproof">EmbedProof</a></b><br>
+<tr>
+<td width="50%" valign="top"><a href="https://devpost.com/software/embedproof"><img src="assets/work-embedproof.svg" alt="EmbedProof" width="100%"></a><br>
+<b><a href="https://devpost.com/software/embedproof">EmbedProof</a></b><br>
 Post-quantum-signed CO2 certificates for Turkish steel under EU CBAM. 664 tests.<br>
-<sub>Solidity · Foundry · FastAPI · LightGBM · Next.js · ML-DSA</sub></td></tr>
-<tr><td width="72"><img src="assets/proj-oncosetu.svg" alt="" width="56"></td><td><b><a href="https://oncosetu-zeta.vercel.app">OncoSetu</a></b><br>
+<sub>Solidity · Foundry · FastAPI · LightGBM · Next.js · ML-DSA</sub></td>
+<td width="50%" valign="top"><a href="https://oncosetu-zeta.vercel.app"><img src="assets/work-oncosetu.svg" alt="OncoSetu" width="100%"></a><br>
+<b><a href="https://oncosetu-zeta.vercel.app">OncoSetu</a></b><br>
 Records continuity for cancer care, live. 1,360 tests. I led the team.<br>
-<sub>Next.js · TypeScript · Postgres</sub></td></tr>
-<tr><td width="72"><img src="assets/proj-lotzero.svg" alt="" width="56"></td><td><b><a href="https://github.com/vj-io/lot-zero">LOT ZERO</a></b><br>
+<sub>Next.js · TypeScript · Postgres</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/vj-io/lot-zero"><img src="assets/work-lotzero.svg" alt="LOT ZERO" width="100%"></a><br>
+<b><a href="https://github.com/vj-io/lot-zero">LOT ZERO</a></b><br>
 Food-recall tracing. 1,082 tests.<br>
-<sub>Next.js · TypeScript · Supabase · Vitest · fast-check</sub></td></tr>
-<tr><td width="72"><img src="assets/proj-anubhav.svg" alt="" width="56"></td><td><b><a href="https://github.com/vj-io/Anubhav">Anubhav</a></b><br>
+<sub>Next.js · TypeScript · Supabase · Vitest · fast-check</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/vj-io/Anubhav"><img src="assets/work-anubhav.svg" alt="Anubhav" width="100%"></a><br>
+<b><a href="https://github.com/vj-io/Anubhav">Anubhav</a></b><br>
 VR public-speaking coach in 22 Indian languages.<br>
-<sub>FastAPI · Flutter · scikit-learn · SHAP · Sarvam AI</sub></td></tr>
-<tr><td width="72"><img src="assets/proj-donkey.svg" alt="" width="56"></td><td><b><a href="https://github.com/vj-io/donkey">Donkey</a></b><br>
+<sub>FastAPI · Flutter · scikit-learn · SHAP · Sarvam AI</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/vj-io/donkey"><img src="assets/work-donkey.svg" alt="Donkey" width="100%"></a><br>
+<b><a href="https://github.com/vj-io/donkey">Donkey</a></b><br>
 Encrypted healthcare records with on-chain access control.<br>
-<sub>Cardano · Aiken · Midnight · Next.js · IPFS</sub></td></tr>
-<tr><td width="72"><img src="assets/proj-desync.svg" alt="" width="56"></td><td><b><a href="https://github.com/vj-io/desync-gameathon8">DESYNC</a></b> (<a href="https://desync-nine.vercel.app">play it</a>)<br>
+<sub>Cardano · Aiken · Midnight · Next.js · IPFS</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/vj-io/desync-gameathon8"><img src="assets/work-desync.svg" alt="DESYNC" width="100%"></a><br>
+<b><a href="https://github.com/vj-io/desync-gameathon8">DESYNC</a></b> (<a href="https://desync-nine.vercel.app">play it</a>)<br>
 First-person stealth game where one key flips the office into code. Three acts, three bosses. Gameathon 8.0 entry.<br>
-<sub>Unity 6.4 · C# · URP · WebGL</sub></td></tr>
+<sub>Unity 6.4 · C# · URP · WebGL</sub></td>
+</tr>
 </table>
 
 Also:
@@ -49,25 +56,39 @@ Also:
 
 17 hackathon wins. Ten of them:
 
-<table>
-<tr><td width="72"><img src="assets/win-top.svg" alt="" width="56"></td><td><b>First Place</b><br>IEEE ClimateChain Global Hackathon 2026 · EmbedProof</td></tr>
-<tr><td width="72"><img src="assets/win-top.svg" alt="" width="56"></td><td><b>Winner, General Track</b><br>Cardano Hackathon Asia, IBW Edition 2025 · Donkey</td></tr>
-<tr><td width="72"><img src="assets/win-top.svg" alt="" width="56"></td><td><b>First Runner-up</b><br>Reskilll Health-a-thon 2026, IIT Bombay · OncoSetu</td></tr>
-<tr><td width="72"><img src="assets/win-top.svg" alt="" width="56"></td><td><b>Sarvam AI Track Prize</b><br>WE Hack 5.0 · Anubhav</td></tr>
-<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>1st Runner-Up, student track</b><br>iQOO Hackathon 2026, Chennai City Battle</td></tr>
-<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Overall Runner-Up (180+ teams)</b><br>Sprintathon 2025 · Neuro Career</td></tr>
-<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Won</b><br>Hackulus, graVITas'25 · Equilibrium, VR muscle neuro-rehabilitation</td></tr>
-<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Third Place</b><br>INNO AI, Innovation Week'26 · Wingman AI</td></tr>
-<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>Third Prize</b><br>InnovAct 2025 · Drone fleet dashboard with YOLOv8</td></tr>
-<tr><td width="72"><img src="assets/win.svg" alt="" width="56"></td><td><b>3rd place</b><br>ReLifer Hackathon 2025 · Drone delivery of CPR kits</td></tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/podium-dark.svg">
+  <img src="assets/podium-light.svg" alt="Podium of ten wins: four won, three runner-up, three third. The list below has each one." width="100%">
+</picture>
+
+<details>
+<summary>The ten wins as a list</summary>
+
+- **First Place:** IEEE ClimateChain Global Hackathon 2026 · EmbedProof
+- **Winner, General Track:** Cardano Hackathon Asia, IBW Edition 2025 · Donkey
+- **First Runner-up:** Reskilll Health-a-thon 2026, IIT Bombay · OncoSetu
+- **Sarvam AI Track Prize:** WE Hack 5.0 · Anubhav
+- **1st Runner-Up, student track:** iQOO Hackathon 2026, Chennai City Battle
+- **Overall Runner-Up (180+ teams):** Sprintathon 2025 · Neuro Career
+- **Won:** Hackulus, graVITas'25 · Equilibrium, VR muscle neuro-rehabilitation
+- **Third Place:** INNO AI, Innovation Week'26 · Wingman AI
+- **Third Prize:** InnovAct 2025 · Drone fleet dashboard with YOLOv8
+- **3rd place:** ReLifer Hackathon 2025 · Drone delivery of CPR kits
+
+</details>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-open-source-dark.svg"><img src="assets/head-open-source-light.svg" alt="Open source" width="100%"></picture></h2>
 
-94 merged pull requests in repositories I do not own.
+96 merged pull requests in repositories I do not own.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg">
+  <img src="assets/merged-light.svg" alt="96 squares, one for each merged pull request: 59 CodeChef-VIT, 25 Thally, 10 in other repositories, 2 irys-stateful-swarms." width="100%">
+</picture>
 
 - **[Thally](https://github.com/thallylabs/thally):** [25 merged PRs](https://github.com/thallylabs/thally/pulls?q=is%3Apr+author%3Avj-io+is%3Amerged), among them a Fern import adapter (part-time contributor).
 - **[CodeChef-VIT](https://github.com/CodeChefVIT):** 59 merged PRs, including the DEVSOC'25 [landing site](https://devsoc25.codechefvit.com/) and portal. Senior Core Committee Member, 2024–2025.
+- **[irys-stateful-swarms](https://github.com/dl1683/irys-stateful-swarms):** [2 merged PRs](https://github.com/dl1683/irys-stateful-swarms/pulls?q=is%3Apr+author%3Avj-io+is%3Amerged) that fix how figures are split and checked between chunks.
 - **Also contributed to:** [gravitas24-landing](https://github.com/CodeChefVIT/gravitas24-landing), [codechef-landing-24](https://github.com/CodeChefVIT/codechef-landing-24), [papers-codechef](https://github.com/CodeChefVIT/papers-codechef), [ForReal-Yantra](https://github.com/DhruvsChopra/ForReal-Yantra) (Unity).
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-community-dark.svg"><img src="assets/head-community-light.svg" alt="Community, writing, certification" width="100%"></picture></h2>
@@ -78,17 +99,27 @@ Also:
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-stack-dark.svg"><img src="assets/head-stack-light.svg" alt="Stack" width="100%"></picture></h2>
 
-<table>
-<tr><td width="72"><img src="assets/icon-dx.svg" alt="" width="56"></td><td><b>Languages</b><br>TypeScript, JavaScript, Python, C++, Java, C#, Kotlin, Solidity, SQL, Dart</td></tr>
-<tr><td width="72"><img src="assets/icon-ai.svg" alt="" width="56"></td><td><b>AI and automation</b><br>Claude, Gemini and OpenAI APIs, MCP, Hugging Face, LoRA, OpenCV, YOLO, scikit-learn, Playwright, Firecrawl</td></tr>
-<tr><td width="72"><img src="assets/icon-xr.svg" alt="" width="56"></td><td><b>XR and games</b><br>Unity, OpenXR, Meta Quest, Three.js</td></tr>
-<tr><td width="72"><img src="assets/icon-chain.svg" alt="" width="56"></td><td><b>Blockchain</b><br>Cardano (Aiken, Hydra, Midnight), Solidity with Hardhat (ERC-4626), IPFS</td></tr>
-<tr><td width="72"><img src="assets/stack-web.svg" alt="" width="56"></td><td><b>Web and mobile</b><br>React, Next.js, Tailwind CSS, ShadCN, Framer Motion, MDX, Flutter, Jetpack Compose</td></tr>
-<tr><td width="72"><img src="assets/stack-data.svg" alt="" width="56"></td><td><b>Backend and data</b><br>Node.js, Express, FastAPI, PostgreSQL, MongoDB, Redis, SQLite, Supabase, Firebase, Prisma, Drizzle</td></tr>
-<tr><td width="72"><img src="assets/stack-cloud.svg" alt="" width="56"></td><td><b>Cloud and tools</b><br>AWS (Lambda, CDK, S3, CloudFront, DynamoDB), Vercel, Cloudflare Workers, Docker, GitHub Actions, Vitest, pytest</td></tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Keyboard of the tools I use, grouped in seven rows. The list below has each one." width="100%">
+</picture>
+
+<details>
+<summary>The stack as a list</summary>
+
+- **Languages:** TypeScript, JavaScript, Python, C++, Java, C#, Kotlin, Solidity, SQL, Dart
+- **AI and automation:** Claude, Gemini and OpenAI APIs, MCP, Hugging Face, LoRA, OpenCV, YOLO, scikit-learn, Playwright, Firecrawl
+- **XR and games:** Unity, OpenXR, Meta Quest, Three.js
+- **Blockchain:** Cardano (Aiken, Hydra, Midnight), Solidity with Hardhat (ERC-4626), IPFS
+- **Web and mobile:** React, Next.js, Tailwind CSS, shadcn/ui, Framer Motion, MDX, Flutter, Jetpack Compose
+- **Backend and data:** Node.js, Express, FastAPI, PostgreSQL, MongoDB, Redis, SQLite, Supabase, Firebase, Prisma, Drizzle
+- **Cloud and tools:** AWS (Lambda, CDK, S3, CloudFront, DynamoDB), Vercel, Cloudflare Workers, Docker, GitHub Actions, Vitest, pytest
+
+</details>
 
 <br>
+
+<img src="assets/bricks.svg" alt="Brick game that plays itself: 17 bricks, one for each hackathon win" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vj-io/vj-io/output/snake-dark.svg">

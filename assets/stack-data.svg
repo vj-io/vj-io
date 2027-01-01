@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Data">
-<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}@keyframes p{0%,82%,100%{transform:scale(1)}91%{transform:scale(1.08)}}.p{animation:p 13s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
-<rect width="96" height="96" rx="20" fill="#fff0d9"/><rect x="1" y="1" width="94" height="94" rx="19" fill="none" stroke="#d0d7de" stroke-width="2"/><g transform="translate(48 48)" fill="#0d1117"><g class="p"><path d="M-24-20C-24-33 24-33 24-20V20C24 33-24 33-24 20z"/>
-<path d="M-25-18C-25-6 25-6 25-18M-25 1C-25 13 25 13 25 1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fff0d9" stroke-width="4.5"/></g></g>
-</svg>
